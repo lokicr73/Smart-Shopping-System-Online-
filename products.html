@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Products - Supermarket</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🛍️ Products</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="products">
+    <!-- Existing Products -->
+    <div class="item">
+      <img src="milk.png" alt="Milk">
+      <h3>Milk</h3>
+      <p>₹50</p>
+      <button onclick="addToCart('Milk',50)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="bread.jpg" alt="Bread">
+      <h3>Bread</h3>
+      <p>₹40</p>
+      <button onclick="addToCart('Bread',40)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="rice.jpg" alt="Rice">
+      <h3>Rice</h3>
+      <p>₹80</p>
+      <button onclick="addToCart('Rice',80)">Add to Cart</button>
+    </div>
+
+    <!-- Extra Products (First 6) -->
+    <div class="item">
+      <img src="eggs.jpg" alt="Eggs">
+      <h3>Eggs</h3>
+      <p>₹60</p>
+      <button onclick="addToCart('Eggs',60)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="apples.jpg" alt="Apples">
+      <h3>Apples</h3>
+      <p>₹120</p>
+      <button onclick="addToCart('Apples',120)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="bananas.jpg" alt="Bananas">
+      <h3>Bananas</h3>
+      <p>₹30</p>
+      <button onclick="addToCart('Bananas',30)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="sugar.jpg" alt="Sugar">
+      <h3>Sugar</h3>
+      <p>₹45</p>
+      <button onclick="addToCart('Sugar',45)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="oil.jpg" alt="Cooking Oil">
+      <h3>Cooking Oil</h3>
+      <p>₹150</p>
+      <button onclick="addToCart('Cooking Oil',150)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="tea.jpg" alt="Tea">
+      <h3>Tea</h3>
+      <p>₹90</p>
+      <button onclick="addToCart('Tea',90)">Add to Cart</button>
+    </div>
+
+    <!-- ✅ Another 6 Products -->
+    <div class="item">
+      <img src="coffee.jpg" alt="Coffee">
+      <h3>Coffee</h3>
+      <p>₹120</p>
+      <button onclick="addToCart('Coffee',120)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="butter.jpg" alt="Butter">
+      <h3>Butter</h3>
+      <p>₹70</p>
+      <button onclick="addToCart('Butter',70)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="cheese.jpg" alt="Cheese">
+      <h3>Cheese</h3>
+      <p>₹200</p>
+      <button onclick="addToCart('Cheese',200)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="tomatoes.jpg" alt="Tomatoes">
+      <h3>Tomatoes</h3>
+      <p>₹50</p>
+      <button onclick="addToCart('Tomatoes',50)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="potatoes.jpg" alt="Potatoes">
+      <h3>Potatoes</h3>
+      <p>₹40</p>
+      <button onclick="addToCart('Potatoes',40)">Add to Cart</button>
+    </div>
+    <div class="item">
+      <img src="onions.jpg" alt="Onions">
+      <h3>Onions</h3>
+      <p>₹35</p>
+      <button onclick="addToCart('Onions',35)">Add to Cart</button>
+    </div>
+  </section>
+
+  <section class="billing">
+    <h2>🧾 Billing Counter</h2>
+    <ul id="cart"></ul>
+    <p>Total: ₹<span id="total">0</span></p>
+    <button onclick="printBill()">🖨️ Print Bill</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
